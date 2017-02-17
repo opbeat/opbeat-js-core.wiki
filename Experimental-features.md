@@ -39,6 +39,8 @@
 
 ## Disabling during development
 
+```javascript
 var appId = isProd ? '<app-id>' : undefined
 var orgId = isProd ? '<org-id>' : undefined
 $opbeatProvider.config({appId,orgId})
+```
